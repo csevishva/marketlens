@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MarketLens • Stock Analytics Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="analytics.js"></script>
+<script defer src="dashboard.js"></script>
+</head>
+<body>
+<main>
+<header><div class="logo"><svg viewBox="0 0 32 32" width="30" aria-hidden="true"><path d="M3 25 12 13 19 18 28 6M21 6H28V13" fill="none" stroke="#151b43" stroke-width="3" stroke-linejoin="round"/></svg></div><div><h1>MarketLens</h1><div class="label">Stock analytics dashboard</div></div></header>
+<nav id="tickers" aria-label="Select a stock"></nav>
+<div class="pair" aria-live="polite"><article id="quote"></article><article id="signal"></article></div>
+<div class="stats" id="stats"></div>
+<div class="layout">
+<article><div class="row"><h2>Price trend</h2><div id="ranges" role="group" aria-label="Time range"></div></div>
+<div class="legend"><span>Price</span><span>20-day avg</span><span>50-day avg</span></div>
+<div class="plot" id="price"></div>
+<p class="hint"><b>How to read it</b> · The teal line tracks the closing price. The dashed lines show the 20-day and 50-day averages. Compare the latest price with both to see how the trend is classified.</p></article>
+<article><h2>Today’s leaderboard</h2><p>Daily change from the previous close</p><div id="leaders"></div></article>
+<article><h2>Trading volume</h2><div class="plot" id="volume"></div><p><b>Green</b> marks an up day or an unchanged close. <b>Pink</b> marks a down day. Taller bars mean more shares traded.</p></article>
+<article><h2>Sector mix</h2><div id="ring"></div><div id="sectors"></div><p>Each stock counts once. The chart shows how the eight sample stocks are distributed across sectors.</p></article>
+</div>
+<section class="guide"><div><b>🚀 Bullish</b><p>Price is above both averages.</p></div><div><b>🐻 Bearish</b><p>Price is below both averages.</p></div><div><b>😐 Sideways</b><p>Price is between the averages or on one of them.</p></div></section>
+<footer>Simulated data through 11 Dec 2026 · Educational illustration only · <button id="export">Download CSV ↓</button></footer>
+</main></body></html>

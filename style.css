@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+:root{--ink:#282342;--muted:#696788;--purple:#703dee;--green:#00895d;--pink:#bf1260}
+body{background:radial-gradient(circle at 93% 10%,#d8f6ff,transparent 45%),radial-gradient(circle at 18% 60%,#f6e5fc,transparent 54%),#efeefd;background-attachment:fixed;color:var(--ink);margin:0;font:16px/1.45 'Segoe UI',Arial,sans-serif}
+main{width:min(1150px,92%);margin:auto;padding:27px 0}
+header,.row,nav,.legend,.leader,#sectors,footer{display:flex;align-items:center;gap:12px}
+.logo{display:grid;place-items:center;width:49px;height:49px;border-radius:15px;background:linear-gradient(130deg,#8e61ff,#47e3da);box-shadow:0 7px 19px #7654eb40}
+h1,h2,p{margin:0}h1{font-size:28px;color:#6850d8;letter-spacing:-1px;line-height:1.2}h2{font-size:19px;letter-spacing:-.4px}
+.label{font-size:12px;letter-spacing:1.6px;font-weight:700;color:var(--muted);text-transform:uppercase}
+nav{margin:20px 0;flex-wrap:wrap;gap:8px}
+button{font:inherit;cursor:pointer;border:0;background:transparent;color:inherit;font-weight:600}
+button:focus-visible,.plot:focus-visible{outline:3px solid #6844d9;outline-offset:3px}
+nav button,#ranges button{border-radius:50px;padding:10px 16px;background:#ffffffc9;box-shadow:0 4px 12px #56478912;font-size:14px}
+button:hover{filter:brightness(.95)}
+button[aria-pressed=true]{background:linear-gradient(110deg,#8459fc,#5c36eb)!important;color:white;box-shadow:0 5px 12px #745cea40!important}
+.pair,.stats,.layout,.guide{display:grid;gap:17px;margin:17px 0}
+.pair{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(4,1fr)}.layout{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}
+article,.guide{background:#ffffffce;border:1px solid #ffffffed;border-radius:23px;padding:23px;box-shadow:0 10px 26px #41387d12;min-width:0}
+p,.legend,#sectors,footer{font-size:14px;color:var(--muted);margin-top:8px}
+p b{color:var(--ink)}
+.big{font-size:clamp(34px,4.6vw,54px);letter-spacing:-2px;line-height:1.25;font-weight:800}
+.value{font-size:clamp(21px,2.45vw,29px);font-weight:750;letter-spacing:-.7px;margin-top:5px}
+.up{color:var(--green)}.down{color:var(--pink)}.change{display:inline-block;font-weight:700;font-size:14px;border-radius:30px;padding:5px 11px;background:#d7faeb}.change.down{background:#fee0ed}
+.meter{height:9px;background:linear-gradient(90deg,#0cb885,#ffbe20,#e61770);border-radius:8px;margin-top:12px;position:relative}.meter i{position:absolute;width:7px;height:17px;top:-4px;background:#282342;border-radius:8px;outline:2px solid white}
+.row{justify-content:space-between;flex-wrap:wrap}#ranges{display:flex;background:#eae6fa;border-radius:30px;padding:4px}#ranges button{background:none;box-shadow:none;padding:5px 14px}
+.legend,#sectors,footer{justify-content:center;flex-wrap:wrap}.legend span:before,#sectors i{content:'';display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:middle;background:var(--c,#00a9ba);margin-right:5px}.legend span:nth-child(2){--c:#efa01c}.legend span:nth-child(3){--c:#9056ff}
+.plot{position:relative;height:275px;touch-action:pan-y;margin-top:12px}.plot svg{display:block;width:100%;height:100%}
+.tip{position:absolute;pointer-events:none;background:#222039;color:white;white-space:pre-line;padding:9px 12px;border-radius:9px;font-size:13px;top:7px;box-shadow:0 4px 16px #15153330}
+.hint{background:#eeeafd;padding:13px;border-radius:12px}
+#leaders{margin-top:16px}.leader{display:grid;grid-template-columns:89px 1fr 58px;width:100%;text-align:left;padding:11px 0;font-size:14px;gap:6px}.leader:hover{background:#f1efff}.leader strong{text-align:right}.track{position:relative;height:9px;background:#eae7f7;border-radius:10px}.track i{position:absolute;background:currentColor;height:100%;border-radius:10px}
+#ring{width:205px;max-width:90%;aspect-ratio:1;border-radius:50%;margin:30px auto;mask:radial-gradient(circle,transparent 44%,black 45%)}.guide{grid-template-columns:repeat(3,1fr)}footer{margin:22px auto;font-size:13px}footer button{color:#5534b8}
+@media(max-width:900px){.layout{grid-template-columns:100%}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.pair,.guide{grid-template-columns:100%}article,.guide{padding:16px}.stats,.layout,.pair{gap:10px;margin:10px 0}.label{font-size:10px}.stats article{padding:13px}.stats p{font-size:12px}.value{font-size:20px}nav button{padding:8px 10px;font-size:12px}.legend{font-size:11px;gap:6px}.plot{height:230px}#ranges button{padding:5px 10px}.leader{font-size:13px}}
